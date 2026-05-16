@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EmployeeLibrary/EmployeeLibrary.csproj" />
+  <Project Path="OOPS_Access_Modifiers/OOPS_Access_Modifiers.csproj" />
+  <Project Path="PublicData/PublicData.csproj" />
+</Solution>
